@@ -1,0 +1,11 @@
+{
+  "name": "Amazon Bedrock 入門ハンズオン",
+  "description": "Amazon Bedrockで生成AIを体験するハンズオンです。基本的な使い方からAPI呼び出し、プロンプトエンジニアリングまでを学びます。",
+  "date": "2026/01/29",
+  "presenter": "AWS Handson Team",
+  "recording": "",
+  "duration": "約90分",
+  "level": "初級",
+  "order": 100,
+  "enabled": true
+}

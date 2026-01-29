@@ -1,0 +1,89 @@
+# ============================================================
+# AWS Bedrock ハンズオン設定ファイル
+# ============================================================
+
+# ハンズオン名（ブラウザのタブに表示されます）
+site_name: "Amazon Bedrock 入門ハンズオン"
+
+# ハンズオンの説明
+site_description: "Amazon Bedrockで生成AIを体験するハンズオン"
+
+# サイトURL（リポジトリ名に合わせて変更）
+site_url: https://d2g4vxtyjwu8ha.cloudfront.net/kiro-repo1/
+
+# ============================================================
+# ナビゲーション設定
+# ============================================================
+nav:
+  - ホーム: index.md
+  - 概要: 01_overview.md
+  - モデルアクセスの設定: 02_setup.md
+  - Playground で体験: 03_playground.md
+  - API を使った呼び出し: 04_api.md
+  - プロンプトエンジニアリング: 05_prompt_engineering.md
+  - クリーンアップ: 99_cleanup.md
+
+# ============================================================
+# 以下は共通設定（通常は変更不要）
+# ============================================================
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/brightness-7
+        name: ダークモードに切り替え
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/brightness-4
+        name: ライトモードに切り替え
+  font:
+    text: Noto Sans JP
+    code: JetBrains Mono
+  icon:
+    logo: material/book-open-page-variant
+  language: ja
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - content.code.annotate
+    - toc.follow
+
+use_directory_urls: true
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - toc:
+      permalink: true
+
+extra:
+  homepage: https://d2g4vxtyjwu8ha.cloudfront.net/
+
+copyright: "&copy; 2024-2025 Handson Portal"
